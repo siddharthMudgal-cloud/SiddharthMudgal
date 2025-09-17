@@ -1,0 +1,18 @@
+meta {
+  name: Message
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3000/messages
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "senderId": "usr-1",
+    "recipientId": "usr-3"
+  }
+}

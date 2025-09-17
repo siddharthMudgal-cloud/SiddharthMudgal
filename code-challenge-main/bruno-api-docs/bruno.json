@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "JavaMessages",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
