@@ -14,7 +14,7 @@ You might want to install the following tools:
 - Gradle
 - Spring Boot
 
-... and you might want to read the docs on these noteworthy dependencies:
+.. and you might want to read the docs on these noteworthy dependencies:
 
 - Spring Data JPA
 - PostgreSQL
